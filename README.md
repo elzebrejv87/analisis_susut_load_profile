@@ -121,14 +121,14 @@ $$I_{\text{unbalance}}(\%) = \frac{\max\left(\vert{}I_a - I_{\text{avg}}\vert{},
 ---
 
 ## 7. Struktur repository
-
+```
 ├── metering_alas_taliwang.ipynb          # Notebook utama (pra-pemrosesan, perhitungan susut & process safety)
 ├── Load_Profile_Alas_Taliwang.csv        # Dataset load profile bersih interval 15-menit (3.072 baris)
 ├── Images/                               # Folder grafik hasil analisis untuk dokumentasi README
 │   ├── beban_dan_susut_MW-1503A798-02.png
 │   └── process_safety_load_profile.png
 └── README.md                             # Dokumentasi proyek
-
+```
 ---
 
 ## 8. Referensi
