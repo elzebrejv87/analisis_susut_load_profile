@@ -117,3 +117,24 @@ $$I_{\text{unbalance}}(\%) = \frac{\max\left(\vert{}I_a - I_{\text{avg}}\vert{},
 1. Klik lencana **Open in Colab** di bagian atas halaman ini, atau buka [`metering_alas_taliwang.ipynb`](metering_alas_taliwang.ipynb) di Google Colab.
 2. Pilih Runtime → Run all untuk menjalankan seluruh perhitungan pembebanan, indikator susut, dan grafik Process Safety.
    Pustaka Python yang digunakan: pandas, numpy, matplotlib, seaborn (seluruhnya sudah terpasang secara bawaan di Google Colab).
+
+---
+
+## 7. Struktur repository
+
+├── metering_alas_taliwang.ipynb          # Notebook utama (pra-pemrosesan, perhitungan susut & process safety)
+├── Load_Profile_Alas_Taliwang.csv        # Dataset load profile bersih interval 15-menit (3.072 baris)
+├── Images/                               # Folder grafik hasil analisis untuk dokumentasi README
+│   ├── beban_dan_susut_MW-1503A798-02.png
+│   └── process_safety_load_profile.png
+└── README.md                             # Dokumentasi proyek
+
+---
+
+## 8. Referensi
+1. IEEE Std C57.91-2011, IEEE Guide for Loading Mineral-Oil-Immersed Transformers and Step-Voltage Regulators.
+2. IEC 60076-7:2018, Power transformers — Part 7: Loading guide for mineral-oil-immersed power transformers.
+3. NEMA MG 1-2016 / IEC 61000-4-30, Electromagnetic Compatibility (EMC) — Part 4-30: Testing and measurement techniques — Power quality measurement methods.
+4. Peraturan Menteri ESDM No. 20 Tahun 2020, Aturan Jaringan Sistem Tenaga Listrik (Grid Code).
+5. SPLN D3.005 / SPLN T6.001, Standar Perusahaan Umum Listrik Negara — Pedoman Perhitungan Susut Teknis dan Non-Teknis Jaringan Tenaga Listrik.
+6. Center for Chemical Process Safety (CCPS), Guidelines for Asset Integrity Management & Process Safety Leading and Lagging Metrics.
