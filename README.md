@@ -88,7 +88,7 @@ $$I_{\text{unbalance}}(\%) = \frac{\max\left(\vert{}I_a - I_{\text{avg}}\vert{},
 | **Indeks Rugi Tembaga Total ($I^2 t_{\text{3-fasa}}$)** | `388.427,52 A²·jam` | Puncak harian terjadi pada `31/10/2026` sebesar `72,53 × 10³ A²·jam` (`18,7%` total bulanan). |
 | **Faktor Daya Tertimbang ($\cos\varphi$)** | `0,8932` | Kenaikan rugi saluran akibat daya reaktif sebesar `+25,3%` dibanding $\cos\varphi = 1$. |
 
-![Visualisasi Pembebanan & Parameter Susut Teknis](Images/beban_dan_susut_MW-1503A798-02.png)
+![Visualisasi Pembebanan & Parameter Susut Teknis](Images/beban_dan_susut.jpg)
 
 ### b. Ringkasan Indikator Process Safety (*Safe Operating Envelope*)
 
@@ -100,7 +100,7 @@ $$I_{\text{unbalance}}(\%) = \frac{\max\left(\vert{}I_a - I_{\text{avg}}\vert{},
 | **Ketidakseimbangan Arus Fasa** | $\le 10\%$ (Peringatan)<br>$\le 20\%$ (Kritis) | **> 10%: 1.499 interval (`48,8%`)**<br>**> 20%: 256 interval** (Maks `44,40%`) | Pemanasan lokal (*stray flux heating*) pada tangki/bushing & arus urutan nol netral. |
 | **Aliran Daya Balik (*Reverse Flow*)** | `kWh rec int == 0` | **901 interval (`225,25 jam`)**, puncak `628,19 kWh/15m` (`19/10 06:45`) | Perubahan siklus gradien termal belitan & pengujian koordinasi proteksi arah. |
 
-![Analisis Process Safety & Integritas Aset Listrik](Images/process_safety_load_profile.png)
+![Analisis Process Safety & Integritas Aset Listrik](Images/process_safety_load_profile.jpg)
 
 ---
 
