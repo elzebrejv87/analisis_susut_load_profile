@@ -115,10 +115,5 @@ $$I_{\text{unbalance}}(\%) = \frac{\max\left(\vert{}I_a - I_{\text{avg}}\vert{},
 ## 6. Cara Menjalankan
 
 1. Klik lencana **Open in Colab** di bagian atas halaman ini, atau buka [`metering_alas_taliwang.ipynb`](metering_alas_taliwang.ipynb) di Google Colab.
-2. Dataset akan dimuat secara otomatis dari repositori GitHub menggunakan tautan *raw*:
-   ```python
-   import pandas as pd
-
-   url_csv = "[https://raw.githubusercontent.com/elzebrejv87/analisis_susut_load_profile/refs/heads/main/Load_Profile_Alas_Taliwang.csv](https://raw.githubusercontent.com/elzebrejv87/analisis_susut_load_profile/refs/heads/main/Load_Profile_Alas_Taliwang.csv)"
-   df = pd.read_csv(url_csv)
-   df['Date/Time'] = pd.to_datetime(df['Date/Time'], format='%d/%m/%Y %H:%M:%S.%f')
+2. Pilih Runtime → Run all untuk menjalankan seluruh perhitungan pembebanan, indikator susut, dan grafik Process Safety.
+   Pustaka Python yang digunakan: pandas, numpy, matplotlib, seaborn (seluruhnya sudah terpasang secara bawaan di Google Colab).
