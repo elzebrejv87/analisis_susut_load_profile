@@ -1,4 +1,4 @@
-# Analisis Pembebanan, Susut Teknis & Process Safety — Metering Alas–Taliwang (`MW-1503A798-02`)
+# Analisis Pembebanan, Susut Teknis & Process Safety — Metering Alas–Taliwang
 
 **Evaluasi Safe Operating Envelope, Indeks Susut Teknis, dan Anomali Operasi Sistem 70 kV**
 
@@ -26,7 +26,7 @@ Seluruh kode analisis dan visualisasi tersimpan dalam [`metering_alas_taliwang.i
 
 ## 2. Data & Pra-Pemrosesan
 
-- **Sumber Data:** Ekspor *Load Profile* AMR/ION Metering titik ukur `MW-1503A798-02` (Penghantar Alas–Taliwang, sistem 70 kV).
+- **Sumber Data:** Ekspor *Load Profile* AMR/ION Metering titik ukur (Penghantar Alas–Taliwang, sistem 70 kV).
 - **Ukuran Dataset:** 3.072 baris × 17 kolom (periode `01/10/2026 00:15:00` s.d. `02/11/2026 00:00:00`, durasi total 32 hari / 768 jam).
 - **Pembersihan Data (*Data Cleaning*):**
 
@@ -106,7 +106,7 @@ $$I_{\text{unbalance}}(\%) = \frac{\max\left(\vert{}I_a - I_{\text{avg}}\vert{},
 
 ## 5. Keterbatasan Analisis
 
-1. **Data Satu Sisi Pengukuran (*Single-End Metering*):** Dataset berasal dari satu titik ukur (`MW-1503A798-02`), sehingga perhitungan susut penghantar menggunakan pendekatan indeks kuadrat arus ($\sum I^2 \cdot \Delta t$) dan parameter resistansi konduktor ($R_{\text{fasa}}$), bukan selisih langsung energi kirim–terima dua gardu induk.
+1. **Data Satu Sisi Pengukuran (*Single-End Metering*):** Dataset berasal dari satu titik ukur Penghantar 70 kV Alas-Taliwang, sehingga perhitungan susut penghantar menggunakan pendekatan indeks kuadrat arus ($\sum I^2 \cdot \Delta t$) dan parameter resistansi konduktor ($R_{\text{fasa}}$), bukan selisih langsung energi kirim–terima dua gardu induk.
 2. **Parameter Fisik Transformator & Penghantar:** Nilai resistansi saluran ($R_{\text{fasa}}$), rugi inti ($P_0$), dan rugi beban penuh ($P_{cu}$) pada *notebook* bersifat parametrik dan perlu disesuaikan dengan data *nameplate* / hasil uji aset aktual di lapangan.
 3. **Resolusi Interval 15-Menit:** Transien cepat berdurasi sub-detik hingga beberapa detik (seperti *inrush current* saat *energizing* atau *voltage sag* sesaat) teragregasi dalam rata-rata interval 15-menit.
 
